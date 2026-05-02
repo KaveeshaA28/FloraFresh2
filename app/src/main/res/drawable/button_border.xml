@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Background color for the button -->
+    <solid android:color="@color/purple_500" /> <!-- Replace with your color -->
+
+    <!-- Border color and width -->
+    <stroke android:color="#9400D3" android:width="2dp" /> <!-- Purple border color -->
+
+    <!-- Rounded corners -->
+    <corners android:radius="8dp" />
+</shape>
